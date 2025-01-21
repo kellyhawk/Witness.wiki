@@ -18,17 +18,17 @@ Legal disputes are most times contractual disputes or industrial relations issue
 The knowledge that an expert asserts is important for the reason that the information that they usually provide within their testimonies must be firmly founded. Lawyers in the field add credibility to the matters they deal in or they bring or present making them credible to the court. It may be a significant source of power that defines the significant prerequisite for the additional result of the disputing parties.
 
 ## Key Industries That Rely on Expert Witness Services
-●	Medical Malpractice Cases: Credible and professional healthcare providers provide Detailed descriptions of the conditions and the treatment process and other deviations from the normal standard.
-●	Construction Disputes: The original design is discussed and the engineer as well as the architect is questioned on issues of design flaws, violation of safety codes, and code.bases.
-●	Financial Litigation: Certified public accountants and financial analysts offer specialized information about cases of fraud, as well as, business values and businesses’ legal requirements.
-●	Intellectual Property: Experts in technology or patent legal advice guide shoppers on the innovation allegations and infringement questions.
+- Medical Malpractice Cases: Credible and professional healthcare providers provide Detailed descriptions of the conditions and the treatment process and other deviations from the normal standard.
+- Construction Disputes: The original design is discussed and the engineer as well as the architect is questioned on issues of design flaws, violation of safety codes, and code.bases.
+- Financial Litigation: Certified public accountants and financial analysts offer specialized information about cases of fraud, as well as, business values and businesses’ legal requirements.
+- Intellectual Property: Experts in technology or patent legal advice guide shoppers on the innovation allegations and infringement questions.
 
 ## The Importance of Choosing the Right Expert Witness
 In the case of litigation, the choice of an expert is pivotal, and therefore, the plaintiff should ensure that s/he retains the right expert witness. Attorneys should seek professionals with:
 
-●	Knowledgeable and skilled in doing their work.
-●	Activities that involve presenting stepped-up concepts in simpler terms.
-●	Credible courtroom testimony can always be given by the history of service.
+- Knowledgeable and skilled in doing their work.
+- Activities that involve presenting stepped-up concepts in simpler terms.
+- Credible courtroom testimony can always be given by the history of service.
 
 Not only does the right expert improve the case’s believability, but it also guarantees the credibility of evidence with the law and the profession.
 
